@@ -12,7 +12,7 @@
         <nav>
             <a href="#home">Home</a>
             <a href="#regras">Regras</a>
-            <a href="#faccoes">Facções</a>
+            <a href="#faccoes">FacÃ§Ãµes</a>
             <a href="#guia">Guia</a>
         </nav>
         <a class="btn" href="#contato">Contato</a>
@@ -32,18 +32,18 @@
         <ul>
             <li>Roleplay acima de qualquer sistema.</li>
             <li>Respeito entre jogadores e staff.</li>
-            <li>Realismo em todas as ações.</li>
+            <li>Realismo em todas as aÃ§Ãµes.</li>
             <li>Uso consciente de comandos.</li>
-            <li>Interpretação coerente com o personagem.</li>
+            <li>InterpretaÃ§Ã£o coerente com o personagem.</li>
         </ul>
     </section>
 
     <section id="faccoes" class="content">
-        <h2>Facções</h2>
+        <h2>FacÃ§Ãµes</h2>
         <div class="cards">
             <div class="card">
                 <h3>Governamentais</h3>
-                <p>PM, PC, PRF, Bombeiros, SAMU, Governo, Judiciário.</p>
+                <p>PM, PC, PRF, Bombeiros, SAMU, Governo, JudiciÃ¡rio.</p>
             </div>
             <div class="card">
                 <h3>Neutras</h3>
@@ -51,14 +51,14 @@
             </div>
             <div class="card">
                 <h3>Criminosas</h3>
-                <p>Gangues, Organizações, Máfias, Cartéis.</p>
+                <p>Gangues, OrganizaÃ§Ãµes, MÃ¡fias, CartÃ©is.</p>
             </div>
         </div>
     </section>
 
     <section id="guia" class="content">
         <h2>Guia</h2>
-        <p>Como entrar e começar sua história no BCR.</p>
+        <p>Como entrar e comeÃ§ar sua histÃ³ria no BCR.</p>
         <ol>
             <li>Entre no servidor pelo IP.</li>
             <li>Leia as regras e o lore.</li>
@@ -67,7 +67,7 @@
     </section>
 
     <footer id="contato">
-        <p>Brasil Central Roleplay | BCR • O centro do Roleplay brasileiro.</p>
+        <p>Brasil Central Roleplay | BCR â€¢ O centro do Roleplay brasileiro.</p>
         <p>Discord: SEU_DISCORD_AQUI</p>
     </footer>
 
